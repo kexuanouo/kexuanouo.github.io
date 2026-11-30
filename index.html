@@ -23,29 +23,73 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@id": "https://kexuanouo.github.io/#website",
       "@type": "WebSite",
       "name": "IRUKA 海豚",
       "alternateName": ["厭璃 YLI", "厌璃 YLI", "海豚腳本", "IRUKA", "海豚中心"],
       "url": "https://kexuanouo.github.io/",
       "inLanguage": "zh-Hant",
-      "publisher": { "@type": "Organization", "name": "厭璃 YLI" }
+      "publisher": { "@id": "https://kexuanouo.github.io/#org" }
     },
     {
+      "@id": "https://kexuanouo.github.io/#org",
       "@type": "Organization",
       "name": "厭璃",
-      "alternateName": ["YLI", "Yanli", "厌璃", "厭璃團隊", "YanLi"],
+      "alternateName": ["YLI", "YanLi", "Yanli", "厌璃", "厭璃團隊"],
       "url": "https://kexuanouo.github.io/",
-      "description": "Roblox 腳本開發團隊，2025 年底成立。"
+      "description": "Roblox 腳本開發團隊，2025 年底成立。開發 Blox Fruits 戰鬥腳本 IRUKA（海豚）。",
+      "foundingDate": "2025",
+      "founder": [
+        { "@id": "https://kexuanouo.github.io/#kexuan" },
+        { "@id": "https://kexuanouo.github.io/#zero" }
+      ],
+      "sameAs": [
+        "https://github.com/kexuanouo",
+        "https://discord.gg/8PkThnVY5X"
+      ]
     },
     {
+      "@id": "https://kexuanouo.github.io/#kexuan",
+      "@type": "Person",
+      "name": "kexuan",
+      "alternateName": ["kexuanouo"],
+      "url": "https://github.com/kexuanouo",
+      "jobTitle": "腳本開發者",
+      "knowsAbout": ["Lua", "Roblox", "虛擬機混淆", "Blox Fruits"],
+      "worksFor": { "@id": "https://kexuanouo.github.io/#org" },
+      "sameAs": ["https://github.com/kexuanouo"]
+    },
+    {
+      "@id": "https://kexuanouo.github.io/#zero",
+      "@type": "Person",
+      "name": "Zero",
+      "alternateName": ["育成"],
+      "jobTitle": "腳本開發者",
+      "worksFor": { "@id": "https://kexuanouo.github.io/#org" }
+    },
+    {
+      "@id": "https://kexuanouo.github.io/#iruka",
       "@type": "SoftwareApplication",
       "name": "IRUKA 海豚",
       "alternateName": ["海豚腳本", "IRUKA Hub", "海豚", "海豚中心", "Iruka"],
+      "url": "https://kexuanouo.github.io/",
       "applicationCategory": "GameApplication",
       "operatingSystem": "Roblox",
-      "author": { "@type": "Organization", "name": "厭璃" },
+      "softwareVersion": "v12",
+      "isAccessibleForFree": true,
+      "author": { "@id": "https://kexuanouo.github.io/#org" },
+      "creator": { "@id": "https://kexuanouo.github.io/#kexuan" },
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TWD" },
-      "description": "Blox Fruits 戰鬥腳本，400 studs 距離、0 延遲攻擊、六路流轉、20Hz 聚怪。"
+      "description": "Blox Fruits 戰鬥腳本，400 studs 距離、0 延遲攻擊、六路流轉、20Hz 聚怪。",
+      "featureList": [
+        "SilentAim 與 Auto Aim",
+        "400 studs 雙重距離判定（3D 直線 + 2D 平面）",
+        "七種 ESP：Name / Box V1 / Box V2 / Tracer / Highlight / Ken / Fruit",
+        "聚怪 Bring Mob：3000 studs 半徑、20Hz 節流、18 studs 死區",
+        "六路流轉攻擊機制",
+        "Succubus VM 混淆（50 個自訂 opcode，每份建置重新隨機化）"
+      ],
+      "sameAs": ["https://github.com/mknhghv/bf"]
     }
   ]
 }
